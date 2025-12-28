@@ -1,4 +1,4 @@
-[🇷🇺 Russian Version](Home-RU)
+# [Русская Версия](Home-RU)
 
 🧪**Welcome to My Slime Pet**!
 
