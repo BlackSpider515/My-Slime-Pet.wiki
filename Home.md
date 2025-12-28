@@ -1,5 +1,5 @@
-[🇷🇺 Русский](Home-RU) | [🇺🇸 English](Home)
----
+[🇷🇺 Russian Version](Home-RU)
+
 🧪**Welcome to My Slime Pet**!
 
 My Slime Pet is a cozy virtual pet simulator where you take care of an adorable, bouncy Slime. Your goal is to keep your pet healthy, happy, and stylish by managing its needs and unlocking unique appearances!
