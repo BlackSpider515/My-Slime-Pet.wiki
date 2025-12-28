@@ -43,3 +43,5 @@ Auto-Save: Your progress is automatically saved to %APPDATA%/MySlimePet.
 Localization: Supports both English and Russian languages.
 
 _**Ready to play?**_ Check out the [Skins Gallery] to choose your favorite hero!
+> ### 🎮 [Скачать последнюю версию для Windows (.exe)](https://github.com/НИК/РЕПО/releases/latest)
+> *Нажмите на ссылку выше, чтобы перейти к странице загрузки актуального релиза.*
